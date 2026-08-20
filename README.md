@@ -1,3 +1,5 @@
+
+
 # GPT/Whisper/DALL-E Telegram Bot with easy deployment using Chalice to AWS Lambda
 <p align="left">
 <img
@@ -18,6 +20,7 @@ GPT/Whisper/DALL-E Telegram Bot using AWS features
 - AWS CLI
 - AWS credentials and region setup in the \`~/.aws/credentials\` file
 - Chalice
+- jq and curl
 
 ## Deployment to AWS Lambda
 
